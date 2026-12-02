@@ -16,10 +16,10 @@ The four posts are live from @ahmadsubhan_ (posted 2 Dec 2026, each verified as 
 
 | # | Our post | Answers make.fun's post | Play code |
 |---|----------|------------------------|-----------|
-| 1 | TBD | TBD | `makefun-crown-galaxy-pier` |
-| 2 | TBD | TBD | `makefun-muffin-vulture-muffin` |
-| 3 | TBD | TBD | `makefun-acorn-gold-envelope` |
-| 4 | TBD | TBD | `makefun-baker-ferret-sprout` |
+| 1 | [2128067799440674955](https://x.com/ahmadsubhan_/status/2128067799440674955) | [2127815299768492175](https://x.com/makefunai/status/2127815299768492175) | `makefun-crown-galaxy-pier` |
+| 2 | [2128067895112655360](https://x.com/ahmadsubhan_/status/2128067895112655360) | [2127762996738888175](https://x.com/makefunai/status/2127762996738888175) | `makefun-muffin-vulture-muffin` |
+| 3 | [2128067981921943592](https://x.com/ahmadsubhan_/status/2128067981921943592) | [2127714998575321542](https://x.com/makefunai/status/2127714998575321542) | `makefun-acorn-gold-envelope` |
+| 4 | [2128068057293873483](https://x.com/ahmadsubhan_/status/2128068057293873483) | [2127677216289063286](https://x.com/makefunai/status/2127677216289063286) | `makefun-baker-ferret-sprout` |
 
 `POSTS.json` at the repository root lists the four post URLs; `main.ts` (Node 22, standard library only) checks the list — 1–4 `x.com`/`twitter.com` status URLs, all from one account, no repeats, real 18–19 digit post ids, ≤16 KiB — and copies it to the output directory. The house reads the posts and their counts from X itself.
 
